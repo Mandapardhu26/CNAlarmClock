@@ -1,0 +1,157 @@
+body{
+    background-color: linear-gradient(90deg, #1CB5E0 30%, #000851 120%);color:white;
+    display: flex;
+    justify-content: center;
+}
+@media screen and (max-width: 518px) {
+  body {
+    min-width: 540px;
+  }
+  #mainView{
+  	width: 100vw;
+  }
+}
+#title{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0px;
+}
+h2{
+	font-family: sans-serif;
+	font-family: cursive;
+	color: white;
+}
+
+#alarmLogo{
+	height: 30px;
+	width: 40px;
+}
+#mainView {
+	height: 700px;
+	width: 500px;
+	border: 2px solid rgb(255, 255, 255);
+	background-color: rgba(216, 3, 244, 0.600);
+	border-radius: 5%;
+	display: block;
+	justify-content: center;
+	position: fixed;
+	overflow-y: scroll;	
+}
+#mainView::-webkit-scrollbar {
+  display: none;
+}
+.center {
+    padding: 0.1em;
+}
+#clockView span{
+	font-family: sans-serif !important;
+	margin: 5px !important;
+	padding: 0px !important;
+	/* border: 1px solid white !important; */
+
+	border-radius: 20% !important;
+	 background-color:   rgba(216, 3, 244, 0.100) !important; 
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) !important;
+}
+.text-3d {
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 4px 4px 2px rgba(0, 0, 0, 0.1); /* Shadow effect */
+  text-align: center; 
+}
+.border {
+	border: 1px solid white;
+}
+#clock{
+  font-size: 32px;
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+  text-align: center;
+}
+
+#alarmName {
+	color: rgb(255, 255, 255);
+}
+.divider {
+  border-top: 1px solid #ffffff;
+  margin: 20px 0;
+}
+/*Alarm Body*/
+.setAlarms {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: white;
+    padding: 1.5em 2em 0em 2em;
+}
+.time {
+    width: 20%;
+     padding-left: 0.2rem;
+    font-size: 1.5rem;
+    background: #CCCCCC;
+    border-color: white;
+    border-radius: 6px;
+    text-align: center;
+}
+#alarmAmpm {
+    width: 20%;
+    font-size: 1.5rem;
+    background: #CCCCCC;
+    border-color: white;
+    border-radius: 6px;
+}
+#setButton {
+    background: rgba(0, 255, 0, 0.8);
+    border: none;
+    font-size: 1rem;
+    padding: 0.4em 1em;
+    border-radius: 10px;
+    box-shadow: 2px 3px rgba(0, 0, 0, 0.2);
+    margin: 2em 0em 0em -15em ;
+}
+#setClear {
+    background: rgba(255, 0, 0, 0.8);
+    border: none;
+    font-size: 1rem;
+    padding: 0.4em 1em;
+    border-radius: 10px;
+    box-shadow: 2px 3px rgba(0, 0, 0, 0.2);
+    margin: -2em -13em 0em  0em;
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+#incomplete-alarms li {
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0.5em 1em;
+    padding: 0.5em;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+label {
+    letter-spacing: 0.1em;
+
+    padding: 0.5em;
+    border-radius: 10px;
+}
+.delete {
+    background: rgba(255, 0, 0, 0.8);
+    border: none;
+    color: white;
+    padding: 0.3em 0.6em;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+#setTone {
+	background-color: ivory;
+}
+

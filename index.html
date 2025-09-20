@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<!-- Specifies the character encoding for the document -->
+	<meta charset="utf-8">
+	<!-- Ensures the page is responsive and scales properly on different devices -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous"> -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<!-- Links to a custom stylesheet for additional styling specific to this project -->
+	<link rel="stylesheet" type="text/css" href="styles.css">
+	<!-- Sets the title of the webpage displayed in the browser tab -->
+	<title >Alarm Clock</title>
+ </head>
+	<!-- Main container for the alarm clock interface, centered on the page -->
+  <body style="background: linear-gradient(90deg, #1CB5E0 30%, #000851 120%);color:white;">
+	<div id="mainView" class="center">
+		<!-- Title section of the alarm clock -->
+		<div id="title">
+			<h2  id="alarmName" style="text-align: center;" class="center text-3d"> Alarm Clock </h2>
+		</div>
+		<div class="divider"></div> <!-- This is to divider which separates the components -->
+		<div id="clockView" class="center">
+			<!-- Displays the current time with hours, minutes, seconds, and AM/PM -->
+			<div id="clock" class="clock center">
+				<!-- Title section for the alarm clock -->
+    			<span id="hrs"></span>:
+    			<span id="mins"></span>:
+    			<span id="secs"></span>
+    			<span id="ampm"></span>
+  			</div>
+		</div>
+		<!-- Another divider for visual separation -->
+		<div class="divider"></div>
+		<!-- This is the section where we'll set the alarms -->
+		 <div class="setAlarms" style="display: flex; flex-direction: column; align-items: center; background: #bb00ff;
+                 background: linear-gradient(90deg, rgba(187, 0, 255, 0.95) 0%, rgba(55, 163, 140, 1) 100%);padding-top: 30px 20px;  border-radius: 15px; padding-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+				 <!-- Header for the alarm-setting section -->
+            <div class="alarmset-header">
+			<h3 style="color: rgb(250, 250, 250) !important; margin-top: 0px;">Set your Alarms: </h3>
+            </div>
+			<!-- Input fields for setting the alarm time -->
+            <div class="alarmset-inputs" style="display: flex; gap: 10px; justify-content: center; align-items: center; margin-bottom: 10px;">
+            <input type="number" class="time" id="alarmHrs" min="1" max="12" value="1" onwheel="this.value = parseInt(this.value) + (event.deltaY > 0 ? -1 : 1); if(this.value < 1) this.value = 12; if(this.value > 12) this.value = 1;if(this.value < 10) this.value = '0' + parseInt(this.value);">
+			
+            <input type="number" class="time" id="alarmMins" min="0" max="59" value="0" onwheel="this.value = parseInt(this.value) + (event.deltaY > 0 ? -1 : 1); if(this.value < 0) this.value = 59; if(this.value > 59) this.value = 0;if(this.value < 10) this.value = '0' + parseInt(this.value);">
+            
+            <input type="number" class="time" id="alarmSecs" min="00" max="59" value="0" onwheel="this.value = parseInt(this.value) + (event.deltaY > 0 ? -1 : 1); if(this.value < 0) this.value = 59; if(this.value > 59) this.value = 0;if(this.value < 10) this.value = '0' + parseInt(this.value);">
+
+            <select  class="time" id="alarmAmpm">
+
+                <option value="AM">AM</option>
+
+                <option value="PM">PM</option>
+
+            </select>
+           
+        </div>
+         <!-- Button to add a new alarm, it will also add it to the recent list of alarm -->
+  			<button id="setButton" type="button" class="btn btn-success">Set Alarm</button>
+            <!-- Button to stop the alarm tone when it starts ringing -->
+  			<button id="setClear" type="button" class="btn btn-danger">Stop Alarm Tone</button>
+        </div>
+         <div class="divider"></div>
+          <div>
+        	<h3 class="allalarms">Alarms List</h3>
+        	<!-- Here will be the list of all recent alarm set by the user -->
+            <ul id="incomplete-alarms"></ul>
+		  </div>
+        </div>
+
+<script type="text/javascript" src="jsFile.js"></script>
+</body>
